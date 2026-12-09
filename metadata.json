@@ -1,0 +1,6 @@
+{
+  "name": "Nhịp Sống Xanh — Công cụ Tự Đánh Giá & Cảnh Báo Thói Quen",
+  "description": "Ứng dụng web tương tác đánh giá rủi ro sức khỏe và tác động môi trường từ thói quen hàng ngày, dựa trên dữ liệu khoa học tổng hợp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
